@@ -47,7 +47,7 @@ function App() {
           <br />by CloudDevOpsHub
         </h1>
         <p className="cdh-sub">
-          India's largest Cloud &amp; DevOps community — 58,000+ learners.
+          India's largest Cloud &amp; DevOps community — 58,000+ learners + WhatsApp community.
           <br />Multi-Cloud (AWS · Azure · GCP) + DevOps with AI.
         </p>
 
