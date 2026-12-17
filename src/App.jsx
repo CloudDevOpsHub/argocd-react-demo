@@ -72,7 +72,7 @@ function App() {
       <section id="next-steps">
         <div id="docs">
           <h2>Vikas Ratnawat</h2>
-          <p>Founder, CloudDevOpsHub · Microsoft MVP · 15+ yrs (Amazon, PwC)</p>
+          <p>Founder, CloudDevOpsHub  · 15+ yrs ( PwC)</p>
           <ul>
             <li>
               <a href={LINKS.linkedin} target="_blank" rel="noreferrer">
