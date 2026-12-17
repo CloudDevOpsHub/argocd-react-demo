@@ -41,7 +41,7 @@ function App() {
       </header>
 
       <section id="center">
-        <span className="cdh-badge">🚀 Deployed via GitHub Actions + ArgoCD (GitOps)</span>
+        <span className="cdh-badge">🚀 Deployed via GitHub Actions + ArgoCD (GitOps) v2 </span>
         <h1>
           This is <span className="grad">ArgoCD Demo</span>
           <br />by CloudDevOpsHub
