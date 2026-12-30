@@ -78,7 +78,7 @@ argocd-react-demo/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Piyush5527/argocd-react-demo.git
+git clone https://github.com/clouddevopshub/argocd-react-demo.git
 cd argocd-react-demo
 ```
 
@@ -152,7 +152,7 @@ Deployment configurations are maintained separately in the GitOps repository.
 
 For Kubernetes and Argo CD setup, refer to:
 
-[GitOps Deployment Repository](https://github.com/Piyush5527/argocd-gitops)
+[GitOps Deployment Repository](https://github.com/CloudDevOpsHub/argocd-gitops)
 
 ## Learning Objectives
 
@@ -172,12 +172,12 @@ For Kubernetes and Argo CD setup, refer to:
 
 ## Author
 
-**Piyush Jain**
+**Vikas**
 
 Software Developer exploring cloud-native engineering,
 GitOps, Kubernetes, and DevOps.
 
-[GitHub Profile](https://github.com/Piyush5527)
+[GitHub Profile](https://github.com/CloudDevOpsHub)
 
 ---
 
