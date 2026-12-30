@@ -19,7 +19,7 @@ The project separates application source code from deployment configurations to 
 
 The Kubernetes deployment configurations are maintained in a separate repository:
 
-[Argo CD GitOps Repository](https://github.com/Piyush5527/argocd-gitops)
+[Argo CD GitOps Repository](https://github.com/CloudDevOpsHub/argocd-gitops)
 
 ## Architecture
 
