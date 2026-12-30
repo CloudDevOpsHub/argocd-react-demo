@@ -18,7 +18,7 @@ function App() {
         <div>
           <h1>THis is a demo change 123 </h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test by 12345678 <code>HMR</code>
+            Edit <code>src/App.jsx</code> and save to test by 123 <code>HMR</code>
           </p>
         </div>
         <button
